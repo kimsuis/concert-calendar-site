@@ -1,0 +1,440 @@
+{
+ "note": "내가 다녀온 공연. 화면이 이 목록을 읽어 '다녀옴'으로 표시하고, 수집 데이터에서 빠진 지난 공연도 홈의 '📒 다녀온 공연'과 목록(내 상태: 다녀옴)에 남겨요. id는 events.json의 공연 번호(모르면 비워도 됨: 날짜+가수로 찾음).",
+ "items": [
+  {
+   "date": "2023-12-16",
+   "artist": "YOASOBI",
+   "title": "YOASOBI ASIA TOUR 2023－2024 LIVE IN SEOUL",
+   "venue": "고려대학교 화정체육관",
+   "pref": "서울 (한국)",
+   "start": "18:00",
+   "memo": "콘서트 · 서울 1일차"
+  },
+  {
+   "date": "2023-12-29",
+   "artist": "성시경",
+   "title": "2023 성시경 연말 콘서트 〈성시경〉",
+   "venue": "KSPO DOME(올림픽체조경기장)",
+   "pref": "서울 (한국)",
+   "start": "19:30",
+   "memo": "콘서트 · 12/29 회차"
+  },
+  {
+   "date": "2023-12-30",
+   "artist": "T1",
+   "title": "T1 Con 2023",
+   "venue": "DDP 아트홀 1관",
+   "pref": "서울 (한국)",
+   "memo": "팬 페스티벌 · 단일 행사"
+  },
+  {
+   "date": "2024-04-07",
+   "artist": "YB",
+   "title": "[부산] 2024 YB TOUR LIGHTS ; INFINITY",
+   "venue": "KBS부산홀",
+   "pref": "부산 (한국)",
+   "start": "17:00",
+   "memo": "콘서트 · 부산 2일차"
+  },
+  {
+   "date": "2024-05-25",
+   "artist": "RADWIMPS",
+   "title": "RADWIMPS WORLD TOUR 2024 “The way you yawn, and the outcry of Peace” [Asia] - Seoul",
+   "venue": "SK올림픽핸드볼경기장",
+   "pref": "서울 (한국)",
+   "start": "19:00",
+   "memo": "콘서트 · 서울 1일차"
+  },
+  {
+   "date": "2024-09-21",
+   "artist": "IU",
+   "title": "2024 IU HEREH WORLD TOUR CONCERT ENCORE：THE WINNING",
+   "venue": "서울월드컵경기장",
+   "pref": "서울 (한국)",
+   "start": "19:00",
+   "memo": "콘서트 · 1회차 / 9월 21일"
+  },
+  {
+   "date": "2024-09-22",
+   "artist": "IU",
+   "title": "2024 IU HEREH WORLD TOUR CONCERT ENCORE：THE WINNING",
+   "venue": "서울월드컵경기장",
+   "pref": "서울 (한국)",
+   "start": "19:00",
+   "memo": "콘서트 · 2회차 / 9월 22일"
+  },
+  {
+   "date": "2024-09-28",
+   "artist": "ダズビー",
+   "title": "2024 DAZBEE Live In Seoul：sincerely",
+   "venue": "YES24 WANDERLOCH HALL",
+   "pref": "서울 (한국)",
+   "start": "18:00",
+   "memo": "콘서트 · 단일 공연"
+  },
+  {
+   "date": "2024-10-03",
+   "artist": "ロクデナシ",
+   "title": "Rokudenashi Oneman Live「Vol．0」Live in Korea",
+   "venue": "노들섬 라이브하우스",
+   "pref": "서울 (한국)",
+   "start": "20:00",
+   "memo": "콘서트 · 단일 공연"
+  },
+  {
+   "date": "2024-11-30",
+   "artist": "Official髭男dism",
+   "title": "OFFICIAL HIGE DANDISM ASIA TOUR 2024 - Rejoice - in SEOUL",
+   "venue": "KINTEX 제1전시장 5홀",
+   "pref": "고양 (한국)",
+   "start": "19:00",
+   "memo": "콘서트 · 서울 추가 공연"
+  },
+  {
+   "date": "2025-03-07",
+   "artist": "『ユイカ』",
+   "title": "『ユイカ』1st LIVE in SEOUL",
+   "venue": "YES24 WANDERLOCH HALL",
+   "pref": "서울 (한국)",
+   "start": "20:00",
+   "memo": "콘서트 · 서울 1일차"
+  },
+  {
+   "date": "2025-03-08",
+   "artist": "『ユイカ』",
+   "title": "『ユイカ』1st LIVE in SEOUL",
+   "venue": "YES24 WANDERLOCH HALL",
+   "pref": "서울 (한국)",
+   "start": "18:00",
+   "memo": "콘서트 · 추가 공연"
+  },
+  {
+   "date": "2025-04-05",
+   "artist": "ずっと真夜中でいいのに。",
+   "title": "YAKI YAKI YANKEE TOUR 続「名巧は愚なるが如し」",
+   "venue": "LaLa arena TOKYO-BAY",
+   "pref": "후나바시, 지바",
+   "start": "18:30",
+   "memo": "콘서트 · 지바 1일차"
+  },
+  {
+   "date": "2025-04-06",
+   "artist": "ずっと真夜中でいいのに。",
+   "title": "YAKI YAKI YANKEE TOUR 続「名巧は愚なるが如し」",
+   "venue": "LaLa arena TOKYO-BAY",
+   "pref": "후나바시, 지바",
+   "start": "16:30",
+   "memo": "콘서트 · 지바 2일차"
+  },
+  {
+   "date": "2025-04-09",
+   "artist": "ロクデナシ",
+   "title": "【追加公演】ロクデナシ 1st Oneman Live「思い出にならないように」",
+   "venue": "Zepp Shinjuku (TOKYO)",
+   "pref": "도쿄",
+   "start": "19:00",
+   "memo": "콘서트 · 추가 공연"
+  },
+  {
+   "date": "2025-04-18",
+   "artist": "ロクデナシ",
+   "title": "Rokudenashi 1st Oneman Live「Not Just A Memory」Live In Korea",
+   "venue": "YES24 LIVE HALL",
+   "pref": "서울 (한국)",
+   "start": "20:00",
+   "memo": "콘서트 · 단일 공연"
+  },
+  {
+   "date": "2025-04-19",
+   "artist": "あいみょん",
+   "title": "AIMYON TOUR 2025 “Dolphin Apartment” in SEOUL",
+   "venue": "KINTEX 제2전시장 9홀",
+   "pref": "고양 (한국)",
+   "start": "18:00",
+   "memo": "콘서트 · 서울 1일차"
+  },
+  {
+   "date": "2025-04-20",
+   "artist": "あいみょん",
+   "title": "AIMYON TOUR 2025 “Dolphin Apartment” in SEOUL",
+   "venue": "KINTEX 제2전시장 9홀",
+   "pref": "고양 (한국)",
+   "start": "17:00",
+   "memo": "콘서트 · 서울 2일차"
+  },
+  {
+   "date": "2025-04-26",
+   "artist": "Ado",
+   "title": "Ado WORLD TOUR 2025 “Hibana” Powered by Crunchyroll",
+   "venue": "さいたまスーパーアリーナ / スタジアムモード",
+   "pref": "사이타마",
+   "start": "17:00",
+   "memo": "콘서트 · 사이타마 1일차"
+  },
+  {
+   "date": "2025-05-03",
+   "artist": "優里",
+   "title": "YUURI ARENA LIVE 2025 at SEOUL",
+   "venue": "KSPO DOME",
+   "pref": "서울 (한국)",
+   "start": "18:00",
+   "memo": "콘서트 · 서울 1일차"
+  },
+  {
+   "date": "2025-05-10",
+   "artist": "ずっと真夜中でいいのに。",
+   "title": "YAKI YAKI YANKEE TOUR 続「名巧は愚なるが如し」",
+   "venue": "福岡国際センター",
+   "pref": "후쿠오카",
+   "start": "18:30",
+   "memo": "콘서트 · 후쿠오카 1일차"
+  },
+  {
+   "date": "2025-05-11",
+   "artist": "ずっと真夜中でいいのに。",
+   "title": "YAKI YAKI YANKEE TOUR 続「名巧は愚なるが如し」",
+   "venue": "福岡国際センター",
+   "pref": "후쿠오카",
+   "start": "16:30",
+   "memo": "콘서트 · 후쿠오카 2일차"
+  },
+  {
+   "date": "2025-05-15",
+   "artist": "Ado",
+   "title": "Ado WORLD TOUR 2025 “Hibana” Powered by Crunchyroll in Seoul",
+   "venue": "KINTEX 제2전시장 9홀",
+   "pref": "고양 (한국)",
+   "start": "20:00",
+   "memo": "콘서트 · 단일 공연"
+  },
+  {
+   "date": "2025-12-22",
+   "artist": "ずっと真夜中でいいのに。",
+   "title": "コズミックどろ団子ツアー",
+   "venue": "東京ガーデンシアター",
+   "pref": "도쿄",
+   "start": "19:00",
+   "memo": "콘서트 · 도쿄 1일차"
+  },
+  {
+   "date": "2025-12-23",
+   "artist": "ずっと真夜中でいいのに。",
+   "title": "コズミックどろ団子ツアー",
+   "venue": "東京ガーデンシアター",
+   "pref": "도쿄",
+   "start": "19:00",
+   "memo": "콘서트 · 도쿄 2일차"
+  },
+  {
+   "date": "2026-01-31",
+   "artist": "fromis_9",
+   "title": "2025-26 fromis_9 WORLD TOUR ENCORE [NOW TOMORROW.]",
+   "venue": "고려대학교 화정체육관",
+   "pref": "서울 (한국)",
+   "start": "18:00",
+   "memo": "콘서트 · 1/31 회차"
+  },
+  {
+   "date": "2026-02-11",
+   "artist": "tuki.",
+   "title": "NIPPON BUDOKAN ～承認欲求爆発～",
+   "venue": "日本武道館",
+   "pref": "도쿄",
+   "start": "18:00",
+   "memo": "콘서트 · 단일 공연"
+  },
+  {
+   "date": "2026-02-13",
+   "artist": "NOMELON NOLEMON",
+   "title": "NOMELON NOLEMON LIVE 2026 “EYE SYNC”",
+   "venue": "EX THEATER ROPPONGI",
+   "pref": "도쿄",
+   "start": "19:00",
+   "memo": "콘서트 · 단일 공연"
+  },
+  {
+   "date": "2026-02-14",
+   "artist": "Vaundy",
+   "title": "Vaundy DOME TOUR 2026 “SILENCE”",
+   "venue": "東京ドーム",
+   "pref": "도쿄",
+   "start": "18:00",
+   "memo": "콘서트 · 도쿄돔 1일차"
+  },
+  {
+   "date": "2026-03-28",
+   "artist": "ずっと真夜中でいいのに。",
+   "title": "ZUTOMAYO INTENSE II「坐・ZOMBIE CRAB LABO」",
+   "venue": "マリンメッセ福岡B館",
+   "pref": "후쿠오카",
+   "start": "18:30",
+   "memo": "콘서트 · 후쿠오카 추가공연 1일차"
+  },
+  {
+   "date": "2026-03-29",
+   "artist": "ずっと真夜中でいいのに。",
+   "title": "ZUTOMAYO INTENSE II「坐・ZOMBIE CRAB LABO」",
+   "venue": "マリンメッセ福岡B館",
+   "pref": "후쿠오카",
+   "start": "17:30",
+   "memo": "콘서트 · 후쿠오카 추가공연 2일차"
+  },
+  {
+   "date": "2026-04-18",
+   "artist": "トゲナシトゲアリ",
+   "title": "TOGENASHI TOGEARI Live in SEOUL “Rinne no Kotowari”",
+   "venue": "YES24 LIVE HALL",
+   "pref": "서울 (한국)",
+   "start": "19:30",
+   "memo": "콘서트 · 1일차"
+  },
+  {
+   "date": "2026-04-19",
+   "artist": "トゲナシトゲアリ",
+   "title": "TOGENASHI TOGEARI Live in SEOUL “Rinne no Kotowari”",
+   "venue": "YES24 LIVE HALL",
+   "pref": "서울 (한국)",
+   "start": "19:30",
+   "memo": "콘서트 · 추가 공연"
+  },
+  {
+   "date": "2026-05-02",
+   "artist": "ロクデナシ",
+   "title": "Rokudenashi 3rd Oneman Live in Seoul 「六花-Rokka-」",
+   "venue": "KBS아레나 (구88체육관)",
+   "pref": "서울 (한국)",
+   "start": "19:00",
+   "memo": "콘서트 · 단일 공연"
+  },
+  {
+   "date": "2026-05-23",
+   "artist": "幾田りら",
+   "title": "Lilas LIVE TOUR 2026 “Laugh” in Seoul",
+   "venue": "올림픽공원 올림픽홀",
+   "pref": "서울 (한국)",
+   "start": "18:00",
+   "memo": "콘서트 · 서울 1일차"
+  },
+  {
+   "date": "2026-05-24",
+   "artist": "須田景凪 (Keina Suda",
+   "artists": [
+    "須田景凪 (Keina Suda",
+    "balloon)"
+   ],
+   "title": "SUDA KEINA TOUR 2026 “GLIMMER” in SEOUL",
+   "venue": "롤링홀",
+   "pref": "서울 (한국)",
+   "start": "16:00",
+   "memo": "콘서트 · 추가 회차 / 5월 24일"
+  },
+  {
+   "date": "2026-07-29",
+   "artist": "ヨルシカ",
+   "title": "ヨルシカ LIVE TOUR 2026「一人称」",
+   "venue": "横浜アリーナ",
+   "pref": "요코하마",
+   "start": "19:00",
+   "memo": "콘서트 · 요코하마 1일차"
+  },
+  {
+   "date": "2026-07-30",
+   "artist": "ヨルシカ",
+   "title": "ヨルシカ LIVE TOUR 2026「一人称」",
+   "venue": "横浜アリーナ",
+   "pref": "요코하마",
+   "start": "19:00",
+   "memo": "콘서트 · 요코하마 2일차"
+  },
+  {
+   "date": "2026-07-31",
+   "artist": "CHIANZ",
+   "title": "CHIANZ Super Holic Tour -ヨギボーとろける夏の31 OSAKA-",
+   "venue": "Yogibo HOLY MOUNTAIN",
+   "pref": "오사카",
+   "start": "19:00",
+   "memo": "콘서트 · 단일 공연"
+  },
+  {
+   "date": "2026-08-02",
+   "artist": "『ユイカ』",
+   "artists": [
+    "『ユイカ』",
+    "luv",
+    "Aooo",
+    "なとり",
+    "ポルカドットスティングレイ",
+    "yama",
+    "ずっと真夜中でいいのに。",
+    "Vaundy"
+   ],
+   "title": "OSAKA GIGANTIC MUSIC FESTIVAL 2026 -THANKS 10TH GIGA-",
+   "venue": "大阪・舞洲スポーツアイランド ジャイガ特設会場",
+   "pref": "오사카",
+   "start": "11:00",
+   "memo": "페스티벌 · 8월 2일"
+  },
+  {
+   "date": "2026-08-04",
+   "artist": "ヨルシカ",
+   "title": "ヨルシカ LIVE TOUR 2026「一人称」",
+   "venue": "マリンメッセ福岡A館",
+   "pref": "후쿠오카",
+   "start": "19:00",
+   "memo": "콘서트 · 후쿠오카 1일차"
+  },
+  {
+   "date": "2026-08-05",
+   "artist": "ヨルシカ",
+   "title": "ヨルシカ LIVE TOUR 2026「一人称」",
+   "venue": "マリンメッセ福岡A館",
+   "pref": "후쿠오카",
+   "start": "19:00",
+   "memo": "콘서트 · 후쿠오카 2일차"
+  },
+  {
+   "date": "2026-08-08",
+   "artist": "Official髭男dism",
+   "title": "OFFICIAL HIGE DANDISM ASIA TOUR 2026 in SEOUL",
+   "venue": "KSPO DOME",
+   "pref": "서울 (한국)",
+   "start": "19:00",
+   "memo": "콘서트 · 서울 DAY 1"
+  },
+  {
+   "date": "2026-08-22",
+   "artist": "なるみや",
+   "title": "なるみや Live Tour 2026「夢見行脚」",
+   "venue": "INSA",
+   "pref": "후쿠오카",
+   "start": "16:00",
+   "memo": "콘서트 · 후쿠오카・春吉"
+  },
+  {
+   "date": "2026-08-22",
+   "artist": "明くる夜の羊",
+   "artists": [
+    "明くる夜の羊",
+    "LOT SPiRiTS",
+    "Pixie Monster"
+   ],
+   "title": "明くる夜の羊 2026 RELEASE TOUR",
+   "venue": "LIVE HOUSE OP's",
+   "pref": "후쿠오카",
+   "start": "18:00",
+   "memo": "합동 라이브 · 후쿠오카 공연"
+  },
+  {
+   "id": "ml1r27bf8",
+   "date": "2026-10-31",
+   "artist": "ダズビー",
+   "title": "DAZBEE ORCHESTRA CONCERT : SYMPHONIA",
+   "venue": "롯데콘서트홀",
+   "pref": "서울 (한국)",
+   "lat": 37.51292,
+   "lng": 127.10274,
+   "url": "https://ticket.melon.com/performance/index.htm?prodId=213959"
+  }
+ ],
+ "source": "kimsuis/myconcert concerts.md (전체 공연 통합표) + 이후 추가"
+}

@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#16131f">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="콘서트">
+  <title>콘서트 일정</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="top">
+    <h1>🎤 콘서트 일정</h1>
+    <span id="updated" class="muted small"></span>
+    <button id="syncBtn" class="icon-btn" title="동기화" hidden>⟳</button>
+  </header>
+
+  <div id="filterBar" class="filter-bar" hidden></div>
+
+  <main>
+    <section id="view-home" class="view"><div class="card empty" style="margin-top:24px">⏳ 공연 정보를 불러오는 중이에요… (몇 초 걸려요)</div></section>
+    <section id="view-calendar" class="view" hidden>
+      <div class="chips" id="calToggles"></div>
+      <div id="calendar"></div>
+    </section>
+    <section id="view-map" class="view" hidden>
+      <div class="chips" id="mapPeriod"></div>
+      <div class="chips" id="mapTools"></div>
+      <div id="map"></div>
+    </section>
+    <section id="view-list" class="view" hidden></section>
+    <section id="view-news" class="view" hidden></section>
+    <section id="view-gift" class="view" hidden></section>
+    <section id="view-settings" class="view" hidden></section>
+  </main>
+
+  <nav class="tabs">
+    <a href="#home" data-tab="home"><span>🏠</span>홈</a>
+    <a href="#calendar" data-tab="calendar"><span>📅</span>달력</a>
+    <a href="#map" data-tab="map"><span>🗺️</span>지도</a>
+    <a href="#list" data-tab="list"><span>📋</span>목록</a>
+    <a href="#news" data-tab="news"><span>📰</span>소식</a>
+    <a href="#gift" data-tab="gift"><span>🎁</span>응모</a>
+    <a href="#settings" data-tab="settings"><span>⚙️</span>설정</a>
+  </nav>
+
+  <div id="sheet" class="sheet" hidden>
+    <div class="sheet-backdrop" data-close></div>
+    <div class="sheet-body" role="dialog" aria-modal="true">
+      <div class="sheet-head"><span class="grab"></span><button class="sheet-close" data-close aria-label="닫기">✕</button></div>
+      <div id="sheetContent"></div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/fullcalendar@6.1.15/index.global.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@fullcalendar/core@6.1.15/locales/ko.global.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script type="module" src="assets/app.js"></script>
+</body>
+</html>
